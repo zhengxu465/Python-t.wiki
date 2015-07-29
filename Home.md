@@ -1,5 +1,6 @@
 Welcome to the Python-t wiki!
 
+#split() Method
 
 ##Description
 
