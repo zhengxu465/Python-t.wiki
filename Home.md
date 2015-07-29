@@ -35,5 +35,6 @@ The following example shows the usage of split() method.
 
 When we run above program, it produces following result −
 
-```['Line1-abcdef', 'Line2-abc', 'Line4-abcd']\n
-['Line1-abcdef', '\nLine2-abc \nLine4-abcd']```
+```['Line1-abcdef', 'Line2-abc', 'Line4-abcd']```
+
+```['Line1-abcdef', '\nLine2-abc \nLine4-abcd']```
